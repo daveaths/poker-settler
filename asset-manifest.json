@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/poker-settler/static/css/main.1b7347fd.css",
+    "main.js": "/poker-settler/static/js/main.bb5e1e89.js",
+    "static/js/453.3fffc73a.chunk.js": "/poker-settler/static/js/453.3fffc73a.chunk.js",
+    "index.html": "/poker-settler/index.html",
+    "main.1b7347fd.css.map": "/poker-settler/static/css/main.1b7347fd.css.map",
+    "main.bb5e1e89.js.map": "/poker-settler/static/js/main.bb5e1e89.js.map",
+    "453.3fffc73a.chunk.js.map": "/poker-settler/static/js/453.3fffc73a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1b7347fd.css",
+    "static/js/main.bb5e1e89.js"
+  ]
+}
